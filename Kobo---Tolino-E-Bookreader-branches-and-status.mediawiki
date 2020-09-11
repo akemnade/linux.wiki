@@ -1,0 +1,39 @@
+=== Compile ===
+make CROSS_COMPILE=arm-linux-gnueabihf- ARCH=arm kobo_defconfig zImage modules dtbs
+
+That needs the waveform
+== Branches ==
+* kobo/base: last mainline release merged with kobo_defconfig and stuff accepted by upstream
+* kobo/touchscreen-simplified-X.Y: cyttsp5 touchscreen with basic features (no proximity, no buttons, etc. but multitouch), probably easier for upstreaming
+* kobo/touchscreen-X.Y: cyttsp5 touchscreen with full features
+* kobo/battery-X.Y: battery/charger driver
+* kobo/epdc-work-vX.Y: EPDC + PXP + EPDC-PMIC: everything needed for displaying things
+* kobo/merged-X.Y: feature branches merged together
+* kobo/merged-5.8+shine2dt: experimental branch with Tolino Shine 2 HD support
+
+== Kernel status ==
+
+{{| class="wikitable"
+|-
+| - || Kobo Clara HD || Tolino Shine 3 || Tolino Shine 2 HD
+|- 
+| SoC            || IMX6SLL       || IMX6SL         || IMX6SL           
+|- 
+| basic devicetree mainlined || v5.5   || v5.6                || v5.10                  
+|-
+| Buttons  || v5.6               || v5.6                   || v5.10                  
+|-
+| LEDs           || v5.5              || v5.6                || v5.10                 
+|-
+| Frontlight     || v5.5: lm3630a     || v5.6: lm3630a     || NTX-EC driver missing
+|- 
+| Touchscreen    || working: cyttsp5   || working: cyttsp5        || v5.10                  
+|- 
+| Battery status || v5.10: rc5t619 (rn5t618)    || v5.10: rc5t619 (rn5t618)     || v5.10: rc5t619 (rn5t618)
+|-
+| RTC            || v5.8:  rc5t619   || v5.8: rc5t619       || v5.10: rc5t619
+|-
+| EPD            || working: mxc_epdc_v2_fb    || partly: mxc_epdc_fb      || partly: mxc_epdc_fb
+|-
+| Wifi           || out-of-tree:  rtl8189fs   || out-of-tree: rtl8189fs      || v5.10: brcmfmac
+|}
