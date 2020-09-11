@@ -13,6 +13,7 @@ installation notes: see https://misc.andi.de1.cc/kobo
 * kobo/merged-5.8+shine2dt: experimental branch with Tolino Shine 2 HD support
 
 == Kernel status ==
+Version marks the kernel version where things have arrived upstream
 
 {| class="wikitable"
 |-
