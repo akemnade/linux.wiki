@@ -8,10 +8,10 @@ installation notes: see https://misc.andi.de1.cc/kobo
 * kobo/touchscreen-simplified-X.Y: cyttsp5 touchscreen with basic features (no proximity, no buttons, etc. but multitouch), probably easier for upstreaming
 * kobo/touchscreen-X.Y: cyttsp5 touchscreen with full features
 * kobo/battery-X.Y: battery/charger driver
-* kobo/epdc-work-vX.Y: EPDC + PXP + EPDC-PMIC: everything needed for displaying things
+* kobo/epdc-vX.Y: EPDC + PXP + EPDC-PMIC: everything needed for displaying things
 * kobo/merged-X.Y: feature branches merged together
-* kobo/merged-5.8+shine2dt: experimental branch with Tolino Shine 2 HD support
-
+* kobo/epdc-drm-X.Y: EPDC via drm subsystem (will be polished for upstreaming)
+* kobo/drm-merged-X.Y: feature branches merged together with the drm variant
 == Kernel status ==
 Version marks the kernel version where things have arrived upstream
 
@@ -35,7 +35,7 @@ Version marks the kernel version where things have arrived upstream
 |-
 | RTC            || v5.8:  rc5t619   || v5.8: rc5t619       || v5.10: rc5t619
 |-
-| EPD            || working: mxc_epdc_v2_fb    || partly: mxc_epdc_fb      || partly: mxc_epdc_fb
+| EPD            || working: mxc_epdc_v2_fb    || working: mxc_epdc_fb / mxc_epdc_drm     || working: mxc_epdc_fb / mxc_epdc_drm
 |-
-| Wifi           || out-of-tree:  rtl8189fs   || out-of-tree: rtl8189fs      || v5.10: brcmfmac
+| Wifi           || out-of-tree:  rtl8189fs   || out-of-tree: rtl8189fs      || v5.10: brcmfmac / out-of-tree rtl8189fs depending on board revision
 |}
