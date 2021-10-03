@@ -17,28 +17,30 @@ Version marks the kernel version where things have arrived upstream
 
 {| class="wikitable"
 |-
-| - || Kobo Clara HD || Tolino Shine 3 || Tolino Shine 2 HD
+| - || Kobo Clara HD || Tolino Shine 3 || Tolino Shine 2 HD || Kobo Libra HD || Tolino Vision 5
 |- 
-| SoC            || IMX6SLL       || IMX6SoloLite         || IMX6SoloLite           
+| SoC            || IMX6SLL       || IMX6SoloLite         || IMX6SoloLite  || IMX6SLL || IMX6SoloLite         
 |- 
-| basic devicetree mainlined || v5.5: imx6sll-kobo-clarahd.dtb   || v5.6: imx6sl-tolino-shine3.dtb                || v5.10: imx6sl-tolino-shine2hd.dtb                  
+| basic devicetree mainlined || v5.5: imx6sll-kobo-clarahd.dtb   || v5.6: imx6sl-tolino-shine3.dtb                || v5.10: imx6sl-tolino-shine2hd.dtb  || WIP || WIP                
 |-
-| Buttons  || v5.6               || v5.6                   || v5.10                  
+| Buttons  || v5.6               || v5.6                   || v5.10 || WIP || WIP                 
 |-
-| LEDs           || v5.5              || v5.6                || v5.10                 
+| LEDs           || v5.5              || v5.6                || v5.10  || WIP || WIP               
 |-
-| Frontlight     || v5.5: lm3630a     || v5.6: lm3630a     || NTX-EC driver missing
+| Frontlight     || v5.5: lm3630a     || v5.6: lm3630a     || NTX-EC driver missing || lm3630a (1) || lm3630a (2)
 |- 
-| Touchscreen    || working: cyttsp5   || working: cyttsp5        || v5.10                  
+| Touchscreen    || working: cyttsp5   || working: cyttsp5        || v5.10     || cyttsp5 || cyttsp 5             
 |- 
-| Battery status || v5.10: rc5t619 (rn5t618)    || v5.10: rc5t619 (rn5t618)     || v5.10: rc5t619 (rn5t618)
+| Battery status || v5.10: rc5t619 (rn5t618)    || v5.10: rc5t619 (rn5t618)     || v5.10: rc5t619 (rn5t618) || rc5t619 (rn5t618) || rc5t619 (rn5t618)
 |-
-| RTC            || v5.8:  rc5t619   || v5.8: rc5t619       || v5.10: rc5t619
+| RTC            || v5.8:  rc5t619   || v5.8: rc5t619       || v5.10: rc5t619 || rc5t619 || rc5t619
 |-
-| EPD            || working: mxc_epdc_v2_fb    || working: mxc_epdc_fb / mxc_epdc_drm     || working: mxc_epdc_fb / mxc_epdc_drm
+| EPD            || working: mxc_epdc_v2_fb    || working: mxc_epdc_fb / mxc_epdc_drm     || working: mxc_epdc_fb / mxc_epdc_drm || WIP || WIP
 |-
-| Wifi           || out-of-tree:  rtl8189fs   || out-of-tree: rtl8189fs      || v5.10: brcmfmac / out-of-tree rtl8189fs depending on board revision
+| Wifi           || out-of-tree:  rtl8189fs   || out-of-tree: rtl8189fs      || v5.10: brcmfmac / out-of-tree rtl8189fs depending on board revision || out-of-tree: rtl8189fs || out-of-tree: rtl8189fs
 |}
+
+(1) cold backlight needs higher overvoltage protection setting which is not given 
 
 == Booting via fastboot on vendor boot (to test things without installing the kernel in flash) ==
 
