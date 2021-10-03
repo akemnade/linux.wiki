@@ -108,3 +108,9 @@ fastboot boot vision5.img
 </pre>
 
 No magic is known to enable fastboot without serial console.
+
+== Upstreaming ==
+* v5.15: Vusb voltage_now sysfs property
+* v5.14: input current limit USB/ADP, charger type detection, IRQ races for RTC/charger
+* v5.13: PWM (for backlight) for Tolino Shine 2 HD
+* v5.12: second uart
