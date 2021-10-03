@@ -85,3 +85,24 @@ cat arch/arm/boot/zImage arch/arm/boot/dts/imx6sl-tolino-shine2hd.dtb >img
 mkbootimg --base 0x80800000 --kernel img  --cmdline "$CMDLINE" -o shine2.img
 fastboot boot shine2.img
 </pre>
+
+press frontlight button while powering on.
+
+=== Tolino Vision 5 ====
+
+Make sure
+<pre>
+CONFIG_ARM_APPENDED_DTB=y 
+CONFIG_ARM_ATAG_DTB_COMPAT=y
+CONFIG_ARM_ATAG_DTB_COMPAT_CMDLINE_FROM_BOOTLOADER=y
+</pre>
+are set.
+
+append devicetree to kernel image and create fastboot image:
+<pre>
+cat arch/arm/boot/zImage arch/arm/boot/dts/imx6sl-tolino-vision5.dtb >img
+mkbootimg --base 0x80800000 --kernel img  --cmdline "$CMDLINE" -o vision5.img
+fastboot boot vision5.img
+</pre>
+
+No magic is known to enable fastboot without serial console.
