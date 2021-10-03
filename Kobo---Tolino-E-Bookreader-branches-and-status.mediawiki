@@ -40,7 +40,7 @@ Version marks the kernel version where things have arrived upstream
 | Wifi           || out-of-tree:  rtl8189fs   || out-of-tree: rtl8189fs      || v5.10: brcmfmac / out-of-tree rtl8189fs depending on board revision
 |}
 
-== Booting via fastboot on vendor boot ==
+== Booting via fastboot on vendor boot (to test things without installing the kernel in flash) ==
 
 hint: depending on fastboot version, running it as root reduces races with permission settings.
 === Kobo Clara HD ===
@@ -61,7 +61,7 @@ mkbootimg --base 0x84800000 --kernel arch/arm/boot/zImage  --second arch/arm/boo
 fastboot boot clara.img (possibly as root)
 </pre>
 
-press page down while turning on devicen, bootloader will activate fastboot.
+press page down while turning on device, bootloader will activate fastboot.
 
 === Tolino Shine 2 HD ===
 
