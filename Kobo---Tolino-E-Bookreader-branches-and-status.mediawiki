@@ -88,7 +88,7 @@ fastboot boot shine2.img
 
 press frontlight button while powering on.
 
-=== Tolino Vision 5 ====
+=== Tolino Vision 5 ===
 
 Make sure
 <pre>
