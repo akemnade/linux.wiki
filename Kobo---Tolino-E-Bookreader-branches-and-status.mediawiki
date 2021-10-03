@@ -17,7 +17,7 @@ Version marks the kernel version where things have arrived upstream
 
 {| class="wikitable"
 |-
-| - || Kobo Clara HD || Tolino Shine 3 || Tolino Shine 2 HD || Kobo Libra HD || Tolino Vision 5
+| - || Kobo Clara HD || Tolino Shine 3 || Tolino Shine 2 HD || Kobo Libra H2O || Tolino Vision 5
 |- 
 | SoC            || IMX6SLL       || IMX6SoloLite         || IMX6SoloLite  || IMX6SLL || IMX6SoloLite         
 |- 
