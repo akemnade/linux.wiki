@@ -40,7 +40,7 @@ Version marks the kernel version where things have arrived upstream
 | Wifi           || out-of-tree:  rtl8189fs   || out-of-tree: rtl8189fs      || v5.10: brcmfmac / out-of-tree rtl8189fs depending on board revision || out-of-tree: rtl8189fs || out-of-tree: rtl8189fs
 |}
 
-(1) cold backlight needs higher overvoltage protection setting which is not configurable 
+(1) cold backlight needs higher overvoltage protection setting which is not configurable via exstisting driver
 
 == Booting via fastboot on vendor boot (to test things without installing the kernel in flash) ==
 
