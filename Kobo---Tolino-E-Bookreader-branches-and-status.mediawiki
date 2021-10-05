@@ -27,13 +27,13 @@ Version marks the kernel version where things have arrived upstream
 |-
 | LEDs           || v5.5              || v5.6                || v5.10  || v5.16 || v5.16               
 |-
-| Frontlight     || v5.5: lm3630a     || v5.6: lm3630a     || NTX-EC driver missing || lm3630a (1) || lm3630a (1)
+| Frontlight     || v5.5: lm3630a     || v5.6: lm3630a     || NTX-EC driver missing || v5.16: lm3630a (1) || v5.16: lm3630a (1)
 |- 
 | Touchscreen    || working: cyttsp5   || working: cyttsp5        || v5.10     || cyttsp5 || cyttsp5             
 |- 
 | Battery status || v5.10: rc5t619 (rn5t618)    || v5.10: rc5t619 (rn5t618)     || v5.10: rc5t619 (rn5t618) || rc5t619 (rn5t618) || rc5t619 (rn5t618)
 |-
-| RTC            || v5.8:  rc5t619   || v5.8: rc5t619       || v5.10: rc5t619 || rc5t619 || rc5t619
+| RTC            || v5.8:  rc5t619   || v5.8: rc5t619       || v5.10: rc5t619 || v5.16: rc5t619 || v5.16: rc5t619
 |-
 | EPD            || working: mxc_epdc_v2_fb    || working: mxc_epdc_fb / mxc_epdc_drm     || working: mxc_epdc_fb / mxc_epdc_drm || WIP || WIP
 |-
