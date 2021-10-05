@@ -66,7 +66,7 @@ turn on device via power button, bootloader will activate fastboot if power butt
 Configure commandline via kernel, set CONFIG_CMDLINE_FORCE
 <pre>
 mkbootimg --base 0x84800000 --kernel arch/arm/boot/zImage  --second arch/arm/boot/dts/imx6sll-kobo-librah2o.dtb -o libra.img
-fastboot boot clara.img (possibly as root)
+fastboot boot libra.img (possibly as root)
 </pre>
 
 press page down while turning on device, bootloader will activate fastboot.
