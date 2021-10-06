@@ -55,7 +55,8 @@ hint: depending on fastboot version, running it as root reduces races with permi
 === starting fastboot via serial console ===
 
 - press a key in your terminal programm to enter uboot commandline while booting.
-- enter fastboot (for mx6sl-based devices which have an older u-boot) or fastboot 0 (for mx6sll-based devices which a newer u-boot)
+
+- enter fastboot (for mx6sl-based devices which have an older u-boot) or fastboot 0 (for mx6sll-based devices which have a newer u-boot)
 
 === Kobo Clara HD ===
 Configure commandline via kernel, set CONFIG_CMDLINE_FORCE (not required if kernel is loaded from µSD)
