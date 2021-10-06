@@ -38,10 +38,14 @@ Version marks the kernel version where things have arrived upstream
 | EPD            || working: mxc_epdc_v2_fb    || working: mxc_epdc_fb / mxc_epdc_drm     || working: mxc_epdc_fb / mxc_epdc_drm || WIP || WIP
 |-
 | Wifi           || out-of-tree:  rtl8189fs   || out-of-tree: rtl8189fs      || v5.10: brcmfmac / out-of-tree rtl8189fs depending on board revision || out-of-tree: rtl8189fs || out-of-tree: rtl8189fs
+| suspend/resume wakeup || ok || (3) || (3) || ok || (3) 
 |}
 
-(1) cold backlight needs higher overvoltage protection setting which is not configurable via exstisting driver
+(1) cold backlight needs higher overvoltage protection setting which is not configurable via existing driver
+
 (2) backlight is available via pwm interface, boost pin not implemented
+
+(3) only shallow sleep with vendor u-boot, no wakeup from deep sleep, with newer u-boot from https://github.com/akemnade/u-boot-fslc no problems seen, calling imx_gpc_pre_suspend(true) starts the trouble
 
 == Booting via fastboot on vendor boot (to test things without installing the kernel in flash) ==
 
