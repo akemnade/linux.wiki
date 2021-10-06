@@ -1,7 +1,7 @@
 === Compile ===
 make CROSS_COMPILE=arm-linux-gnueabihf- ARCH=arm kobo_defconfig zImage modules dtbs
 
-installation notes: see https://misc.andi.de1.cc/kobo
+installation notes (currently only for Kobo Clara HD): see https://misc.andi.de1.cc/kobo
 
 == Branches ==
 * kobo/base: last mainline release merged with kobo_defconfig and stuff accepted by upstream
