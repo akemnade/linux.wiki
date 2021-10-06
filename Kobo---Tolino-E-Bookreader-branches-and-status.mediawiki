@@ -52,18 +52,18 @@ hint: depending on fastboot version, running it as root reduces races with permi
 - enter fastboot (for mx6sl-based devices which have an older u-boot) or fastboot 0 (for mx6sll-based devices which a newer u-boot)
 
 === Kobo Clara HD ===
-Configure commandline via kernel, set CONFIG_CMDLINE_FORCE
+Configure commandline via kernel, set CONFIG_CMDLINE_FORCE (not required if kernel is loaded from µSD)
 
 <pre>
 mkbootimg --base 0x84800000 --kernel arch/arm/boot/zImage  --second arch/arm/boot/dts/imx6sll-kobo-clarahd.dtb -o clara.img
 fastboot boot clara.img (possibly as root)
 </pre>
 
-turn on device via power button, bootloader will activate fastboot if power button is still pressed
+turn on device via power button, bootloader will activate fastboot if power button is still pressed.
 
 === Kobo Libra H2O ===
 
-Configure commandline via kernel, set CONFIG_CMDLINE_FORCE
+Configure commandline via kernel, set CONFIG_CMDLINE_FORCE (not required if kernel is loaded from µSD)
 <pre>
 mkbootimg --base 0x84800000 --kernel arch/arm/boot/zImage  --second arch/arm/boot/dts/imx6sll-kobo-librah2o.dtb -o libra.img
 fastboot boot libra.img (possibly as root)
