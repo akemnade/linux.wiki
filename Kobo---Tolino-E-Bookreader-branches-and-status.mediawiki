@@ -114,7 +114,7 @@ mkbootimg --base 0x80800000 --kernel img  --cmdline "$CMDLINE" -o vision5.img
 fastboot boot vision5.img
 </pre>
 
-No magic is known to enable fastboot without serial console.
+Pressing the power button for around 30 seconds enables fastboot.
 
 == Upstreaming ==
 * v5.16: Devicetrees for Kobo Libra H2O and Tolino Vision 5
